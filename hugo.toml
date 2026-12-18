@@ -67,3 +67,7 @@ theme = "yassi"
     categoryId = "DIC_xxxxxxxxxxxxx"
     lightTheme = "light"
     darkTheme = "dark"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
