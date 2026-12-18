@@ -1,0 +1,8 @@
+[1] https://github.com/yassi/hugo-theme-yassi/tree/main
+    Referenced documentation for the "yassi" theme.
+[2] Gemini 4 Hydrogen. Google. Used from 12/15/26 to 12/18/26.
+    - Files written by AI:
+        - assets/css/custom.css
+    - Files written by me
+        - content/projects/mocktail-making-robot.md
+        - content/about.md

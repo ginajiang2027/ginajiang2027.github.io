@@ -1,77 +1,69 @@
-baseurl = "https://example.com"
-defaultContentLanguage = "en"
-locale = "en"
+baseURL = "https://ginajiang2027.github.io/"
+locale = "en-us"
 title = "Gina Jiang"
-theme = "dream"
+theme = "yassi"
 
-# [services]
-# [services.disqus]
-# shortname = ""
-# [services.googleAnalytics]
-# ID = ""
+[services]
+  [services.googleAnalytics]
+    ID = "G-XXXXXXXXXX"  # Your GA4 measurement ID
 
 [params]
-# zenMode = true
+  CoverImage = "/images/avatar.svg"  # or your own image
+  CoverImageWidth = 150
+  
+  # Theme Colors
+  # Accent color used for site title underline, timeline bullets, and project cards
+  accentColor = "#1563d1"  # Light blue (default)
+  accentColorDark = "#046edf"  # Lighter blue for dark mode
+  
+  # Project display mode
+  useProjectCarousel = false          # or false for grid
+  projectCarouselFullWidth = false   # true to break carousel out to full viewport width
+  
+  # Search
+  enableSearch = true  # Enable site search with Fuse.js
 
-lightTheme = "emerald"
-darkTheme = "forest"
+  # Timeline filter
+  enableTimelineFilter = false  # true to show All / Posts / Projects filter above the timeline
+  timelineFilterStyle = "pills"  # "pills" (default) or "dropdown"
+  
+  # Timeline Starting Point (optional)
+  # timelineStart = "🚀 And so it begins..."
+  # timelineStartSubText = "Additional context or details..."  # optional
+  # timelineStartDate = "Jan 2023"  # optional
+  
+  # Social Media Links
+  [params.social]
+    github = "https://github.com/ginajiang2027"
+  #  twitter = "https://twitter.com/yourusername"
+    linkedin = "https://linkedin.com/in/gina-g-jiang"
+  # facebook = "https://facebook.com/yourusername"
+  # instagram = "https://instagram.com/yourusername"
+  # tiktok = "https://tiktok.com/@yourusername"
+  # snapchat = "https://snapchat.com/add/yourusername"
+    email = "ginajiang@u.northwestern.edu"
 
-# backgroundImage = "img/global-background.jpg"
-# backgroundImageDark = ""
+  [[menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 1
 
-# author = "Dream"
-# description = ""
-avatar = "ng_headshot.jpg"
-headerTitle = "Gina Jiang"
-motto = "MS in Robotics @ Northwestern"
-
-# footerBottomText = ""
-
-# rss = true
-
-# utterancesRepo = ""
-
-# valine = true
-# LEANCLOUD_APP_ID = ""
-# LEANCLOUD_APP_KEY = ""
-
-# waline = true
-# walineServer = ""
-
-email = "ginajiang@u.northwestern.edu"
-
-siteStartYear = 2026
-
-# favicon = "favicon.ico"
-
-# Syntax highlighting
-# customSyntaxHighlighting = true
-
-# options
-stickyNav = true
-# reorderNavItems = ["about", "search", "rss", "posts", "categories", "tags"]
-collapseNavItems = ["posts", "categories", "tags"]
-# noDefaultSummaryCover = true
-# hideAuthorInSummary = true
-showTableOfContents = true
-# showPostTaxonomies = true
-# showSummaryCoverInPost = true
-# imageZoomableInPost = true
-# showPrevNextPost = true
-reorderShares = []
-
-# [params.navItems]
-
-# [params.twikoo]
-# enabled = true
-# envID = ""
-# region = ""
-# lang = ""
-
-# [params.advanced]
-# customCSS = ["css/custom.css"]
-# customJS = []
-
-# [params.experimental]
-# jsDate = true
-# jsDateFormat = "yyyy年MM月dd日"
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 2
+  
+  [[menu.main]]
+    name = "Projects"
+    url = "/projects/"
+    weight = 3
+  
+  # Giscus Comments (optional)
+  [params.giscus]
+    enabled = false
+    repo = "yourusername/your-comments-repo"
+    repoId = "R_xxxxxxxxxxxxx"
+    category = "Announcements"
+    categoryId = "DIC_xxxxxxxxxxxxx"
+    lightTheme = "light"
+    darkTheme = "dark"

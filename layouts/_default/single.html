@@ -1,0 +1,47 @@
+{{ define "main" }}
+
+{{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
+{{ $dateHuman := .Date | time.Format ":date_long" }}
+
+<article class="post-article">
+  <header class="post-header">
+    <h1 class="post-title">{{ .Title }}</h1>
+    <div class="post-meta">
+      <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
+      {{ if .Params.categories }}
+      <span class="post-meta-separator">•</span>
+      {{ partial "terms.html" (dict "taxonomy" "categories" "page" .) }}
+      {{ end }}
+      {{ if .Params.tags }}
+      <span class="post-meta-separator">•</span>
+      {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+      {{ end }}
+    </div>
+
+    {{ with .Params.github }}
+    <div class="post-github">
+      <a href="{{ . }}" target="_blank" rel="noopener noreferrer">View Source on GitHub ↗</a>
+    </div>
+    {{ end }}
+
+    {{ if .Summary }}
+    <p class="post-summary">{{.Summary}}</p>
+    {{ end }}
+  </header>
+  
+  {{/*
+  {{ if .Params.main_image }}
+  <div class="post-image">
+    <img src="{{ .Params.main_image }}" alt="{{ .Title }}">
+  </div>
+  {{ end }}
+  */}}
+
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+
+  {{ partial "giscus.html" . }}
+</article>
+
+{{ end }}

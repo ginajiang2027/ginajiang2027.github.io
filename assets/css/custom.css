@@ -1,0 +1,101 @@
+.cover-intro {
+  margin-top: 24px;
+  line-height: 1.4;
+}
+
+.cover-intro p {
+  line-height: 1.4;
+  margin-top: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.social-link.email:hover {
+  background: #333333;
+  border-color: #333333;
+}
+
+.featured-image {
+  height: 300px; 
+}
+
+.featured-image[data-pos="top"]    { background-position: center 25%; }
+.featured-image[data-pos="center"] { background-position: center 50%; }
+.featured-image[data-pos="lower"]  { background-position: center 70%; }
+.featured-image[data-pos="bottom"] { background-position: center 85%; }
+
+
+/* Title container below the GIF */
+.featured-overlay {
+  background: var(--card-bg);
+  padding: 15px 15px 6px 15px; /* top | right | bottom | left */
+}
+
+/* Switch title text from white to theme-aware text color */
+.featured-card-title {
+  color: var(--text-primary);
+}
+
+/* Summary text container directly below the title */
+.featured-summary {
+  padding: 0 15px 15px 15px;
+}
+
+.post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 0.4rem;
+}
+
+.post-github {
+  text-align: center;
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.post-github a {
+  text-decoration: underline;
+}
+
+.post-content img,
+article img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+}
+
+.post-content img[src$=".gif"],
+article img[src$=".gif"] {
+  max-width: 300px;
+  width: 100%;
+}
+
+figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 1.75rem auto;
+  text-align: center;
+}
+
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 0.6rem auto;
+}
+
+figure figcaption,
+figure figcaption p {
+  margin: 0;
+  font-size: 0.7rem;
+  color: #6b7280;
+  font-style: italic;
+  line-height: 1.4;
+  text-align: center;
+}
+
